@@ -1,0 +1,15 @@
+site_name: Manual de Impresoras Térmicas
+theme:
+  name: material
+  language: es
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Inicio: index.md
+  - Mantenimiento: mantenimiento.md
+  - Configuración de Software: software.md
